@@ -1,6 +1,6 @@
 # Introduction to Amphisbaena
   1. [Introduction](https://github.com/SRSTLCI/amphisbaena/wiki/Introduction-to-Amphisbaena)
-  1. [Amphisbaena in Abstract]()
+  1. [Amphisbaena in Abstract](https://github.com/SRSTLCI/amphisbaena/wiki/Amphisbaena-in-Abstract)
 ## 1. How Amphisbaena Structures Data
   1. [Data Storage](https://github.com/SRSTLCI/amphisbaena/wiki/Data-Storage)
   1. [Containers and Elements](https://github.com/SRSTLCI/amphisbaena/wiki/Containers-and-Elements)
