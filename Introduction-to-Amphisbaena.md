@@ -1,0 +1,9 @@
+The Wóoyake Project requires a custom solution for the unification of its data. To that end, we have been engineering a new method of bringing together data from several different sources, including Transkribus, FLEx, and ELAN. By bringing these file types together, we create a meaningful file format that supports all of the features required by the project.
+
+Amphisbaena was a project born of Mother Necessity. We needed a way to unify several disparate file types that had a commonality of being XML-based file types. Several solutions were considered, including a variety of data mapping software solutions. In time, it was discovered that these were unsuitable for our needs as we needed to make more granular decisions about how the data moves and is formatted for the goals of the Wóoyake Project.
+
+As a result, Amphisbaena began as a project that acted as an umbrella name for several purpose-built programming scripts to unify data in the Wóoyake Project, which had nothing in common with one another other than their name and purpose in intelligently combining data. When it became clear that maintaining and updating several different scripts wouldn't be feasible for the future of our platform, it was decided that Amphisbaena needed to be recreated from scratch as a more flexible format. The current incarnation of Amphisbaena was born, and now uses a single underlying library to build and modify XML files with programmer and user intent. 
+
+The Amphisbaena app serves as a proof of concept for this technology, as well as a working example of how this work could benefit a project, such as our own Wóoyake Project.
+
+In this document, we document the current Swift 5 implementation of Amphisbaena, and the underlying approaches which would allow Amphisbaena to be reimplemented in another programming language to suit other platforms.
