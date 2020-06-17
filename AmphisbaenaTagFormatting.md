@@ -1,0 +1,3 @@
+To enable the XML generation capability without hard-coding certain XML tags and syntax, a static structure was implemented called `AmphisbaenaTagFormatting`. All of the elements you can find in an XML file are defined in this structure, as well as the methods required to construct elements rapidly. The structure also provides functions that generate XML from classes that conform to `AmphisbaenaXMLTaggable`.
+
+The struct definition for `AmphisbaenaTagFormatting` is provided here on GitHub: [Link](https://github.com/SRSTLCI/amphisbaena/blob/master/Amphisbaena/Amphisbaena%20Basic%20Types/AmphisbaenaTagFormatting.swift)
