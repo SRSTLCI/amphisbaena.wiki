@@ -4,7 +4,7 @@ An *element*, by contrast to a [container](https://github.com/SRSTLCI/amphisbaen
 class Amphisbaena_Element {
     String name = “element”;
     String content = “Element content here.”;
-    HashMap<String, Integer> attributes = new HashMap<>();
+    HashMap<String, String> attributes = new HashMap<>();
 }
 ```
 
