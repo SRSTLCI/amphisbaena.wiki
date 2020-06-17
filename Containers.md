@@ -5,7 +5,7 @@ class Amphisbaena_Container {
 	String name = “container”;
 	ArrayList<Amphisbaena_Container> containers = new ArrayList<Amphisbaena_Container>();
 	ArrayList<Amphisbaena_Element> elements = new ArrayList<Amphisbaena_Element>();
-	HashMap<String, Integer> attributes = new HashMap<>();
+	HashMap<String, String> attributes = new HashMap<>();
 }
 ```
 
