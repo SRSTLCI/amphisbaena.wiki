@@ -1,0 +1,12 @@
+`Amphisbaena_Container` is the implementation of the Container concept in Swift 5. The class definition can be found here on GitHub: [Link](https://github.com/SRSTLCI/amphisbaena/blob/master/Amphisbaena/Amphisbaena%20Basic%20Types/Amphisbaena_Container.swift)
+
+* The optional value `rawFileContent` may contain the original string of a file when the content of a container comes from a file. It is optional because not all containers may reference existing file content, and thus it is `nil` if this does not exist.
+* `isRoot` is a Bool that is true when the container is the root container in the tree structure. It is the highest ancestor member of the tree; no containers can contain it.
+* `sortElements(by closure:)` allows you to provide a closure to sort the elements in this container in place using the criteria you provide in the closure.
+* `addElement()` appends an instance of a `AmphisbaenaXMLTaggable` conforming class to the elements of this container, and sets its parent to this container.
+* `getOrderedElements()` provides you a list of this container's elements where they match the name provided by the `elementName` parameter. The resulting array maintains the order they had in this container.
+* `getFirstElement()` returns the first element of the given name found in the container. If the named element isn't in the container, this returns `nil` instead. Useful for rapidly finding an element with a unique name.
+* `hasElementsMatching()` looks for an element with an exact match with the `name` and `matchingAttributes` parameter. This is returned in an array, which provides each match found in the order they were found. If `recursively` is true, it will also check through all descendants.
+* `searchForElement()` in all of its variations looks for an enclosed element that matches the parameters you provide. The different variations allow you to specify a `name`, a single `attribute`, an `attribute: withValue` pair, and the ability to search through all descendants with the `recursively` parameter.
+* `flatMap()` transforms the entire container into an array of `AmphisbaenaXMLTaggable` objects. Useful for iterating through the entire container.
+* Conforms to `NSCopying` to allow for copying Containers.
